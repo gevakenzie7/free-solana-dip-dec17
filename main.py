@@ -46,6 +46,9 @@ RSI_EXIT = 55.0
 HOLD_LIMIT = 30
 MAX_NAMES = 2
 COOLDOWN = 12
+# Round-trip cost in the replay: 10 bps fee plus 5 bps slippage on
+# each side. The +2.5 percent harvest target is over eight times this.
+ROUND_TRIP_COST = 0.0030
 SLIPPAGE_BPS = 300
 MIN_SPEND_USDC = 50
 WINDOW_BARS = 72
